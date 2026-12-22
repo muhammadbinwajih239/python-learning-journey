@@ -17,6 +17,7 @@ The topics below reflect the Python concepts I have studied and practised so far
 - Basic input validation using string methods and conditions
 - f-Strings for formatted output
 - Mutability and immutability
+- List comprehension: basic syntax, transformations, filtering with conditions, conditional expressions, and nested loops
 
 ### 2. Python Data Structures
 
@@ -57,6 +58,7 @@ Small examples for practising core Python concepts.
 - [Mutability vs Immutability](./01-python-fundamentals/mutability_vs_immutability.py)
 - [f-Strings](./01-python-fundamentals/f_strings.py)
 - [Python Functions](./01-python-fundamentals/functions.py)
+- [List Comprehension](./01-python-fundamentals/list_comprehension.py)
 
 ### 02. Basic Calculator
 
@@ -123,6 +125,7 @@ Examples:
 python 01-python-fundamentals/string_methods.py
 python 01-python-fundamentals/f_strings.py
 python 01-python-fundamentals/functions.py
+python 01-python-fundamentals/list_comprehension.py
 python 02-calculator/calculator.py
 python 03-class-report-system/report_card.py
 python 04-smart-bus-ticket-booking-system/main.py
