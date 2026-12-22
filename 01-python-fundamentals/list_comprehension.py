@@ -1,155 +1,91 @@
-# ==========================================
 # LIST COMPREHENSION
-# ==========================================
-#
-# List comprehension is a concise way to create a new list
-# from an existing iterable, such as a list or range.
-#
-# Basic syntax:
-# new_list = [expression for item in iterable]
-#
-# With a filtering condition:
-# new_list = [expression for item in iterable if condition]
+
+numbers = [1, 2, 3, 4, 5, 6]
 
 
-# ==========================================
-# 1. Creating a List with List Comprehension
-# ==========================================
+# 1. Basic List Comprehension
 
-numbers = [1, 2, 3, 4, 5]
-
-# Create a new list containing numbers from 1 to 5.
 new_numbers = [number for number in numbers]
 
-print("New List:", new_numbers)
+print(new_numbers)
 
 
-# ==========================================
-# 2. Transforming List Elements
-# ==========================================
+# 2. List Comprehension with an Expression
 
-# Create a list of squares.
 squares = [number ** 2 for number in numbers]
 
-print("Squares:", squares)
-
-# Create a list of cubes.
-cubes = [number ** 3 for number in numbers]
-
-print("Cubes:", cubes)
-
-# Double every number in the list.
-doubled_numbers = [number * 2 for number in numbers]
-
-print("Doubled Numbers:", doubled_numbers)
+print(squares)
 
 
-# ==========================================
-# 3. Filtering Elements with if
-# ==========================================
+# 3. List Comprehension with if (Filtering)
 
-# The if condition at the end keeps only matching elements.
 even_numbers = [number for number in numbers if number % 2 == 0]
 
-print("Even Numbers:", even_numbers)
-
-odd_numbers = [number for number in numbers if number % 2 != 0]
-
-print("Odd Numbers:", odd_numbers)
+print(even_numbers)
 
 
-# ==========================================
-# 4. Using if-else in List Comprehension
-# ==========================================
+# 4. List Comprehension with Multiple Conditions
 
-# if-else is placed before the for loop.
-# It decides which value will be added to the new list.
+selected_numbers = [
+    number for number in numbers
+    if number > 2 and number < 6
+]
 
-number_labels = [
+print(selected_numbers)
+
+
+# 5. List Comprehension with if-else
+
+number_types = [
     "Even" if number % 2 == 0 else "Odd"
     for number in numbers
 ]
 
-print("Number Labels:", number_labels)
+print(number_types)
 
 
-# ==========================================
-# 5. String List Comprehension
-# ==========================================
+# 6. List Comprehension with if-elif-else Logic
 
-fruits = ["apple", "banana", "mango", "orange"]
+values = [-2, 0, 3]
 
-# Convert every fruit name to uppercase.
-uppercase_fruits = [fruit.upper() for fruit in fruits]
+number_status = [
+    "Positive" if number > 0
+    else "Negative" if number < 0
+    else "Zero"
+    for number in values
+]
 
-print("Uppercase Fruits:", uppercase_fruits)
-
-# Keep only fruit names that contain more than five characters.
-long_fruit_names = [fruit for fruit in fruits if len(fruit) > 5]
-
-print("Long Fruit Names:", long_fruit_names)
+print(number_status)
 
 
-# ==========================================
-# 6. Traditional for Loop vs List Comprehension
-# ==========================================
+# 7. Nested for Loops in List Comprehension
 
-# Using a traditional for loop:
-loop_squares = []
+pairs = [
+    (number, letter)
+    for number in [1, 2]
+    for letter in ["A", "B"]
+]
 
-for number in numbers:
-    loop_squares.append(number ** 2)
-
-print("Squares (For Loop):", loop_squares)
-
-# Using list comprehension:
-comprehension_squares = [number ** 2 for number in numbers]
-
-print("Squares (List Comprehension):", comprehension_squares)
+print(pairs)
 
 
-# ==========================================
-# 7. Practice Exercises
-# ==========================================
+# 8. Nested List Comprehension (Flattening a List)
 
-# Try to solve these exercises yourself.
-# Write your solutions below each question.
+matrix = [[1, 2], [3, 4]]
 
-practice_numbers = [3, 6, 9, 12, 15, 18, 21, 24]
-practice_words = ["python", "data", "science", "code", "learning"]
+flattened_list = [
+    number
+    for row in matrix
+    for number in row
+]
 
-# Exercise 1:
-# Create a new list containing the square of each number
-# in practice_numbers.
+print(flattened_list)
 
 
-# Exercise 2:
-# Create a new list containing only numbers greater than 10
-# from practice_numbers.
+# 9. String List Comprehension
 
+words = ["python", "list", "comprehension"]
 
-# Exercise 3:
-# Create a new list containing the first letter of each word
-# in practice_words.
+uppercase_words = [word.upper() for word in words]
 
-
-# Exercise 4:
-# Convert every word in practice_words to uppercase.
-
-
-# Exercise 5:
-# Create a list that labels each number in practice_numbers
-# as "Even" or "Odd" using if-else.
-
-
-# ==========================================
-# IMPORTANT NOTES
-# ==========================================
-
-# 1. List comprehension creates a new list.
-# 2. The expression determines what value is added.
-# 3. The for loop goes through each item in the iterable.
-# 4. An if condition at the end filters elements.
-# 5. An if-else expression before the for loop chooses a value.
-# 6. Use list comprehension for simple and readable operations.
-# 7. A regular for loop can be clearer for complex logic.
+print(uppercase_words)
